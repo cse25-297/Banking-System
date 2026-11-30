@@ -1,0 +1,11 @@
+{
+  "name": "Banking System JavaFX Desktop",
+ "image": "mcr.microsoft.com/devcontainers/java:25-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "password": "vscode"
+    }
+  },
+  "forwardPorts": [6080, 5901],
+  "runArgs": ["--shm-size=1g"]
+}
